@@ -1,0 +1,9 @@
+# --- Obsidian 系统文件 ---
+.obsidian/workspace      # 你的窗口布局，不需要同步
+.obsidian/workspace.json
+.obsidian/cache
+.obsidian/plugins/obsidian-git/data.json # 如果你装了 git 插件
+
+# --- 操作系统文件 ---
+.DS_Store
+Thumbs.db
